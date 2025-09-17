@@ -1,0 +1,1080 @@
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Program Studi S1 Teknik Informatika - Universitas Ngudi Waluyo
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Scroll smooth */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Animate fade-in on scroll */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+ </head>
+ <body class="bg-gradient-to-b from-blue-50 to-blue-100 text-gray-800">
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-blue-800 bg-opacity-90 backdrop-blur-md shadow-md z-50">
+   <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <!-- Logo + Text -->
+    <a class="flex items-center space-x-7" href="#beranda">
+     <img alt="Logo" class="h-12 w-12" src="unw.CC306KHJ (1).png"/>
+     <span class="text-3xl font-bold text-white hover:text-yellow-400 transition-colors">
+      Teknik Informatika
+     </span>
+    </a>
+    <ul class="hidden md:flex space-x-4 font-semibold text-white">
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#beranda">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#profil">
+       Profil
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#tentang">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#kurikulum">
+       Kurikulum
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#fasilitas">
+       Fasilitas
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#kegiatan">
+       Kegiatan &amp; Prestasi
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#kontak">
+       Kontak
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-400 transition-colors" href="#pendaftaran">
+       Pendaftaran
+      </a>
+     </li>
+    </ul>
+    <button class="md:hidden text-blue-700 focus:outline-none" id="menu-btn">
+     <i class="fas fa-bars fa-lg">
+     </i>
+    </button>
+   </div>
+   <div class="hidden md:hidden bg-white bg-opacity-95 shadow-inner" id="mobile-menu">
+    <ul class="flex flex-col space-y-3 px-6 py-4 font-semibold text-blue-800">
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#beranda">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#profil">
+       Profil
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#tentang">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#kurikulum">
+       Kurikulum
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#fasilitas">
+       Fasilitas
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#kegiatan">
+       Kegiatan &amp; Prestasi
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#kontak">
+       Kontak
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-400 transition-colors" href="#pendaftaran">
+       Pendaftaran
+      </a>
+     </li>
+    </ul>
+   </div>
+  </nav>
+  <!-- Beranda -->
+  <section class="pt-16 bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 text-white" id="beranda">
+   <div class="max-w-7xl mx-auto px-8 py-16 flex flex-col md:flex-row items-center gap-12">
+    <div class="md:w-1/2 space-y-6 fade-in">
+     <h1 class="text-4xl md:text-5xl font-extrabold leading-tight drop-shadow-lg">
+      Program Studi
+      <br/>
+      S1 Teknik Informatika
+      <br/>
+      <span class="text-yellow-400">
+       Universitas
+       <br/>
+       Ngudi Waluyo
+      </span>
+     </h1>
+     <p class="text-lg md:text-xl font-medium drop-shadow-md">
+      Mencetak lulusan unggul di bidang teknik informatika dengan keahlian, inovasi, dan etika profesional untuk siap bersaing di era digital dan tantangan global.
+     </p>
+     <a class="inline-block bg-yellow-400 text-blue-900 font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition-colors" href="#pendaftaran">
+      Daftar Sekarang
+    </a>
+  </div>
+  <div class="md:w-1/2">
+  <div class="shadow-lg p-1 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+   <img src="WhatsApp Image 2025-09-15 at 13.56.41.jpeg" class="rounded-xl shadow-xl mx-auto" height="400" width="600"/>
+  </div>
+ </div>
+</section>
+  <!-- Profil -->
+  <section class="max-w-7xl mx-auto px-6 py-20 bg-gradient-to-b from-blue-50 to-blue text-gray-800" id="profil">
+   <h2 class="text-3xl font-bold text-blue-800 mb-10 text-center fade-in">
+    Profil Program Studi
+   </h2>
+   <div class="grid md:grid-cols-3 gap-12">
+    <div class="bg-white rounded-xl shadow-lg p-8 fade-in">
+     <h3 class="text-xl font-semibold text-blue-700 mb-4 flex items-center">
+      <i class="fas fa-history mr-3 text-yellow-400">
+      </i>
+      Sejarah Program Studi
+     </h3>
+     <p class="text-gray-700 leading-relaxed">
+      Program Studi S1 Teknik Informatika, Universitas Ngudi Waluyo (UNW) didirikan berdasarkan Keputusan Menteri Riset, Teknologi, dan Pendidikan Tinggi Nomor 262/KPT/I/2016 pada tanggal 29 Agustus 2016. Penggabungan STIKES Ngudi Waluyo, AKBID Ngudi Waluyo, dan AKPER Ngudi Waluyo di Kabupaten Semarang, menjadi Universitas Ngudi Waluyo yang diselenggarakan oleh Yayasan Ngudi Waluyo Ungaran di Kabupaten Semarang, Provinsi Jawa Tengah.
+      <br/>
+      Program studi ini bertujuan untuk menghasilkan ahli di bidang IT yang mampu merencanakan, menganalisis, mendesain, mengimplementasi, dan memelihara sistem informasi dan proses pengembangan IT.
+     </p>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-8 fade-in">
+     <h3 class="text-xl font-semibold text-blue-700 mb-4 flex items-center">
+      <i class="fas fa-bullseye mr-3 text-yellow-400">
+      </i>
+      Visi Program Studi
+     </h3>
+     <p class="text-gray-700 leading-relaxed">
+      Menjadi program studi yang unggul dibidang teknik informatika yang berbudaya sehat dan bereputasi internasional.
+     </p>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-8 fade-in">
+     <h3 class="text-xl font-semibold text-blue-700 mb-4 flex items-center">
+      <i class="fas fa-balance-scale mr-3 text-yellow-400">
+      </i>
+      Misi Program Studi
+     </h3>
+     <ul class="list-disc list-inside text-gray-700 space-y-2">
+      <li>
+       Menyelenggarakan kegiatan pendidikan dan pengajaran teknik informatika yang unggul dibidang teknik informatika yang berbudaya sehat dan bereputasi internasional untuk menjamin peningkatan serta perkembangan kualitas Program Studi.
+      </li>
+      <li>
+       Menyelenggarakan penelitian dan pengabdian kepada masyarakat yang inovatif yang unggul dibidang teknik informatika yang berbudaya sehat, dan bereputasi internasional.
+      </li>
+      <li>
+       Membangun tata kelola manajemen prodi yang memiliki akuntabilitas, akseptabilitas, dan berbudaya organisasi yang sehat.
+      </li>
+      <li>
+       Membangun jaringan kerja sama yang sehat dan saling menguntungkan dengan para pemangku kebijakan (stakeholders) di dalam dan luar negeri.
+      </li>
+     </ul>
+    </div>
+   </div>
+  </section>
+  <!-- Tentang Kami -->
+  <section class="pt-16 bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 text-white py-20" id="tentang">
+   <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-12 text-center fade-in">
+     Tentang Kami
+    </h2>
+    <!-- Struktur Organisasi -->
+    <div class="mb-16 fade-in">
+     <h3 class="text-2xl font-semibold text-white mb-6 flex items-center justify-center">
+      <i class="fas fa-sitemap mr-3 text-yellow-400">
+      </i>
+      Struktur Organisasi
+     </h3>
+     <img class="mx-auto rounded-lg shadow-lg" height="400" src="WhatsApp Image 2025-09-11 at 09.04.32.jpeg" width="900"/>
+    </div>
+    <!-- Dosen & Staf Pengajar -->
+    <div>
+     <h3 class="text-2xl font-semibold text-white mb-10 flex items-center justify-center">
+      <i class="fas fa-chalkboard-teacher mr-3 text-yellow-400">
+      </i>
+      Dosen Program Studi S1 Teknik Informatika
+     </h3>
+     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+       <img src="WhatsApp Image 2025-09-08 at 14.40.05.jpeg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Sri Mujiono, S.Kom., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Ketua Program Studi
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="WhatsApp Image 2025-09-08 at 14.39.33.jpeg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Ade Pratama, S.Kom., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Sekertaris Program Studi
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="WhatsApp Image 2025-09-08 at 14.24.33.jpeg" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Yoannes Romando Sipayung, S.Kom., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Gugus Penjaminan Mutu (GPM)
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="Portrait with Indonesian Batik Shirt.png" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Agung Wibowo, S.Kom., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Pengabdian Kepada Masyarakat (PPM)
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="34 - SESI FOTO DOSEN FKP.png" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Iwan Setiawan Wibisono, S.T., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Dosen
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="Calm Portrait of a Southeast Asian Man.png" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Abdul Rohman, S.Pd., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Dosen
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="ChatGPT Image Sep 9, 2025, 09_27_37 AM.png" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Dr. Kustiyono, S.Kom., S.E., M.Kom., Ak.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Dosen
+       </p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-6 text-center fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+        <img src="ChatGPT Image Sep 9, 2025, 09_36_32 AM.png" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" height="200" width="200"/>
+       <h4 class="text-lg font-semibold text-blue-800">
+        Ucta Pradema Sanjaya, S.Kom., M.Kom.
+       </h4>
+       <p class="text-yellow-400 font-medium">
+        Dosen
+       </p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Kurikulum & Mata Kuliah -->
+  <section class="max-w-7xl mx-auto px-6 py-20" id="kurikulum">
+   <h2 class="text-3xl font-bold text-blue-800 mb-12 text-center fade-in">
+    Skema Kurikulum &amp; Mata Kuliah
+   </h2>
+   <div class="grid md:grid-cols-2 gap-12">
+    <div class="bg-white rounded-xl shadow-lg p-8 fade-in">
+     <h3 class="text-2xl font-semibold text-blue-700 mb-6 flex items-center">
+      <i class="fas fa-book-open mr-3 text-yellow-400">
+      </i>
+      Skema Kurikulum
+     </h3>
+     <img class="rounded-lg shadow-md mx-auto" height="400" src="WhatsApp Image 2025-09-08 at 10.21.57.jpeg" width="600"/>
+    </div>
+    <div class="bg-white rounded-xl shadow-lg p-8 fade-in overflow-y-auto max-h-[480px]">
+     <h3 class="text-2xl font-semibold text-blue-700 mb-6 flex items-center">
+      <i class="fas fa-list-ul mr-3 text-yellow-400">
+      </i>
+      Daftar Mata Kuliah
+     </h3>
+     <div class="space-y-6">
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 1
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Pendidikan Agama
+         </span>
+         - 14KN01
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pendidikan Pancasila
+         </span>
+         - 14KN02
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pengantar Teknik Informatika
+         </span>
+         - 14KK01
+        </li>
+        <li>
+         <span class="font-semibold">
+          Kalkulus
+         </span>
+         - 14KKM01
+        </li>
+        <li>
+         <span class="font-semibold">
+          Algoritma Dan Pemrograman
+         </span>
+         - 14KK03
+        </li>
+        <li>
+         <span class="font-semibold">
+          Organisasi dan Arsitektur Komputer
+         </span>
+         - 14KK04
+        </li>
+        <li>
+         <span class="font-semibold">
+          Sistem Operasi
+         </span>
+         - 14KK05
+        </li>
+        <li>
+         <span class="font-semibold">
+          Basis Data
+         </span>
+         - 14KK06
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 2
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Bahasa Inggris 1
+         </span>
+         - 14KU01
+        </li>
+        <li>
+         <span class="font-semibold">
+          Logika Informatika
+         </span>
+         - 14KKM02
+        </li>
+        <li>
+         <span class="font-semibold">
+          Aljabar Linier
+         </span>
+         - 14KKM03
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pemograman Web
+         </span>
+         - 14KK11
+        </li>
+        <li>
+         <span class="font-semibold">
+          Jaringan Komputer
+         </span>
+         - 14KK29
+        </li>
+        <li>
+         <span class="font-semibold">
+          Leadership
+         </span>
+         - 14KP01
+        </li>
+        <li>
+         <span class="font-semibold">
+          Kebijakan Kesehatan
+         </span>
+         - 14KU03
+        </li>
+        <li>
+         <span class="font-semibold">
+          Multimedia
+         </span>
+         - 14KK08
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 3
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Big Data
+         </span>
+         - 14KK28
+        </li>
+        <li>
+         <span class="font-semibold">
+          Matematika Diskrit
+         </span>
+         - 14KKM04
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pend. Kewargenagaraan &amp; Pend. Anti Korupsi
+         </span>
+         - 14KN03
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pemograman Berorientasi Objek
+         </span>
+         - 14KK09
+        </li>
+        <li>
+         <span class="font-semibold">
+          Rekayasa Perangkat Lunak
+         </span>
+         - 14KK13
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pemograman Jaringan
+         </span>
+         - 14KK30
+        </li>
+        <li>
+         <span class="font-semibold">
+          Sistem Informasi
+         </span>
+         - 14KK31
+        </li>
+        <li>
+         <span class="font-semibold">
+          Komputasi Paralel dan Terdistribusi
+         </span>
+         - 14KK32
+        </li>
+        <li>
+         <span class="font-semibold">
+          Kecerdasan Buatan/Articial Intelligence
+         </span>
+         - 14KK33
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 4
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Bahasa Indonesia
+         </span>
+         - 14KN04
+        </li>
+        <li>
+         <span class="font-semibold">
+          Bahasa Iggris 2
+         </span>
+         - 14KU02
+        </li>
+        <li>
+         <span class="font-semibold">
+          Enterpreneurship
+         </span>
+         - 14KP02
+        </li>
+        <li>
+         <span class="font-semibold">
+          Cloud Computing
+         </span>
+         - 14KK22
+        </li>
+        <li>
+         <span class="font-semibold">
+          Manajemen dan Keamanan Jaringan
+         </span>
+         - 14KK34
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pemograman Berbasis Platform
+         </span>
+         - 14KK35
+        </li>
+        <li>
+         <span class="font-semibold">
+          Data Mining
+         </span>
+         - 14KK20
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pengolahan Citra Digital
+         </span>
+         - 14KK36
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 5
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Manajemen Proyek TIK
+         </span>
+         - 14KK37
+        </li>
+        <li>
+         <span class="font-semibold">
+          Analisis Dan Desain Perangkat Lunak
+         </span>
+         - 14KK38
+        </li>
+        <li>
+         <span class="font-semibold">
+          Interaksi Manusia dan Komputer
+         </span>
+         - 14KK38
+        </li>
+        <li>
+         <span class="font-semibold">
+          Machine Learning
+         </span>
+         - 14KK40
+        </li>
+        <li>
+         <span class="font-semibold">
+          Probabilitas dan Statistik
+         </span>
+         - 14KKM04
+        </li>
+        <li>
+         <span class="font-semibold">
+          Metodologi Penelitian
+         </span>
+         - 14KK18
+        </li>
+        <li>
+         <span class="font-semibold">
+          Analisis dan Desain Jaringan
+         </span>
+         - 14KK41
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 6
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Implementasi dan Pengujian Perangkat Lunak
+         </span>
+         - 14KK38
+        </li>
+        <li>
+         <span class="font-semibold">
+          Pengembangan Jaringan
+         </span>
+         - 14KK44
+        </li>
+        <li>
+         <span class="font-semibold">
+          Keamanan Sistem Informasi
+         </span>
+         - 14KK43
+        </li>
+        <li>
+         <span class="font-semibold">
+          MK Pilihan 1
+         </span>
+         - 14KKxx
+        </li>
+        <li>
+         <span class="font-semibold">
+          Keprofesian Informatika
+         </span>
+         - 14KP04
+        </li>
+        <li>
+         <span class="font-semibold">
+          Dokumentasi Proyek Perangkat Lunak
+         </span>
+         - 14KK45
+        </li>
+        <li>
+         <span class="font-semibold">
+          Analisis Performansian Jaringan Komputer
+         </span>
+         - 14KK41
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 7
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Bahasa Inggris 3 / Toefl
+         </span>
+         - 14KU03
+        </li>
+        <li>
+         <span class="font-semibold">
+          MK Pilihan 2
+         </span>
+         - 14KKxx
+        </li>
+        <li>
+         <span class="font-semibold">
+          KKN
+         </span>
+         - 14KU06
+        </li>
+        <li>
+         <span class="font-semibold">
+          MK Pilihan 3
+         </span>
+         - 14KKxx
+        </li>
+        <li>
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Semester 8
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Skripsi
+         </span>
+         - 14KK27
+        </li>
+       </ul>
+      </div>
+      <div>
+       <h4 class="font-semibold text-blue-800">
+        Mata Kuliah Pilihan
+       </h4>
+       <ul class="list-disc list-inside text-gray-700 space-y-1">
+        <li>
+         <span class="font-semibold">
+          Sistem Pakar
+         </span>
+         - 14KK47
+        </li>
+        <li>
+         <span class="font-semibold">
+          Digital Forensik
+         </span>
+         - 14KK48
+        </li>
+        <li>
+         <span class="font-semibold">
+          Sistem Pendukung Keputusan / DSS
+         </span>
+         - 14KK49
+        </li>
+        <li>
+         <span class="font-semibold">
+          Komputer Vision
+         </span>
+         - 14KK50
+        </li>
+        <li>
+         <span class="font-semibold">
+          Internet Of Thing
+         </span>
+         - 14KK51
+        </li>
+        <li>
+         <span class="font-semibold">
+          Web Semantik
+         </span>
+         - 14KK52
+        </li>
+        <li>
+         <span class="font-semibold">
+          Sistem Media Interaktif
+         </span>
+         - 14KK
+        </li>
+       </ul>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Fasilitas -->
+  <section class="bg-blue-50 py-20" id="fasilitas">
+   <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-blue-800 mb-12 text-center fade-in">
+     Fasilitas
+    </h2>
+    <div class="grid md:grid-cols-3 gap-12">
+     <div class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+      <img src="WhatsApp Image 2025-09-17 at 09.30.30 (1).jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+      <h3 class="text-xl font-semibold text-blue-700 mb-2">
+       Laboratorium Komputer
+      </h3>
+      <p class="text-gray-700">
+       Laboratorium Komputer adalah fasilitas pokok untuk praktikum dan pengenmbangan proyek Mahasiswa Teknik Informatika.
+      </p>
+     </div>
+     <div class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+      <img src="WhatsApp Image 2025-09-17 at 09.34.03.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+      <h3 class="text-xl font-semibold text-blue-700 mb-2">
+       Ruang Kelas
+      </h3>
+      <p class="text-gray-700">
+       Ruang kelas yang nyaman untuk mendukung proses belajar mengajar yang interaktif.
+      </p>
+     </div>
+     <div class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+      <img src="WhatsApp Image 2025-09-17 at 09.30.30.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+      <h3 class="text-xl font-semibold text-blue-700 mb-2">
+       Fasilitas Pendukung
+      </h3>
+      <p class="text-gray-700">
+       Tersedia Aula serbaguna, Kantin, Perpustakaan lengkap, dan Area santai, untuk mendukung kegiatan akademik dan non-akademik mahasiswa.
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Kegiatan & Prestasi -->
+  <section class="max-w-7xl mx-auto px-6 py-20" id="kegiatan">
+   <h2 class="text-3xl font-bold text-blue-800 mb-12 text-center fade-in">
+    Kegiatan &amp; Prestasi
+   </h2>
+   <div class="grid md:grid-cols-3 gap-10">
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img src="ChatGPT Image Sep 12, 2025, 09_36_00 AM.png" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Workshop Penyusunan Buku Referensi dan Buku Ajar
+     </h3>
+     <p class="text-gray-700">
+      Pada tanggal 12 Agustus 2025, Program Studi Sarjana Teknik Informatika, Universitas Ngudi Waluyo, menyelenggakan kegitan Workshop "Penyusunan Buku Referensi dan Buku Ajar Menuju Peningkatan Kinerja Akademik", dengan menghadirkan narasumber Dr. De Rosal Ignatius Moses Setiadi, M.Kom.
+     </p>
+    </article>
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img SRC="WhatsApp Image 2025-09-12 at 09.45.09.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Kunjungan Ke Universitas Udayana
+     </h3>
+     <p class="text-gray-700">
+      Pada hari Kamis 28 Agustus 2025, seluruh Dosen dari Program Studi Sarjana Teknik Informatika, Universitas Ngudi Waluyo, Berkunjung ke Universitas Udayana di Bali.
+     </p>
+    </article>
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img src="WhatsApp Image 2025-09-12 at 09.45.10.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Kuliah Pakar "Data Science"
+     </h3>
+     <p class="text-gray-700">
+      Pada 10 Agustus 2025, Program Studi Sarjana Teknik Informatika, Universitas Ngudi Waluyo, menyelenggarakan Kegiatan Kuliah Pakar tetang "Data Science" dengan menghadirkan narasumber Dr. Muhamad Akrom, M.Si, seorang Dosen dari Universitas Dian Nuswantoro.
+     </p>
+    </article>
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img src="WhatsApp Image 2025-09-12 at 10.00.32.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Lomba Desain Poster Edukasi Protokol New Normal
+     </h3>
+     <p class="text-gray-700">
+      Juara I tingkat Lokal Lomba Desain Poster Edukasi Protokol New Normal, yang di selenggarakan oleh BEM UNW, Pada tahun 2020.
+     </p>
+    </article>
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img src="WhatsApp Image 2025-09-12 at 10.00.32 (1).jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Lomba Desain Poster Pendidikan
+     </h3>
+     <p class="text-gray-700">
+      Juara II tingkat Nasional Lomba Desain Poster Pendidikan, yang di selenggarakan oleh Bidikmisi UIN Walisongo, Pada Tahun 2020.
+     </p>
+    </article>
+    <article class="bg-white rounded-xl shadow-lg p-6 fade-in hover:shadow-yellow-400 hover:scale-105 transition-transform duration-300">
+     <img src="WhatsApp Image 2025-09-12 at 10.00.32.jpeg" class="rounded-lg mb-4 w-full object-cover" height="250" width="400"/>
+     <h3 class="text-xl font-semibold text-blue-700 mb-2">
+      Mahasiswa Berprestasi Lomba Seni Suara Tunggal Tingkat
+     </h3>
+     <p class="text-gray-700">
+      Juara 1 tingkat Lokal Mahasiswa Berprestasi Lomba Seni Suara Tunggal, tingkat Fakultas Lokal, Pada Tahun 2017. 
+     </p>
+    </article>
+   </div>
+  </section>
+  <!-- Kontak & Lokasi -->
+  <section class="bg-blue-50 py-20" id="kontak">
+   <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-blue-800 mb-12 text-center fade-in">
+     Kontak &amp; Lokasi
+    </h2>
+    <div class="grid md:grid-cols-2 gap-12">
+     <div class="bg-white rounded-xl shadow-lg p-8 fade-in">
+      <h3 class="text-2xl font-semibold text-blue-700 mb-6 flex items-center">
+       <i class="fas fa-map-marker-alt mr-3 text-yellow-400">
+       </i>
+       Alamat Kampus
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Program Studi S1 Teknik Informatika, Fakultas Komputer dan Pendidikan, Universitas Ngudi Waluyo.
+       <br/>
+       Jl. Diponegoro No. 186, Gedanganak, Ungaran Timur, Kabupaten Semarang, Jawa Tengah, Indonesia.
+      </p>
+      <h3 class="text-2xl font-semibold text-blue-700 mb-6 flex items-center">
+       <i class="fas fa-envelope mr-3 text-yellow-400">
+       </i>
+       Email
+      </h3>
+      <p class="text-gray-700 mb-4">
+       info informatika@unw.ac.id
+      </p>
+      <h3 class="text-2xl font-semibold text-blue-700 mb-6 flex items-center">
+       <i class="fas fa-phone-alt mr-3 text-yellow-400">
+       </i>
+       Telepon
+      </h3>
+      <p class="text-gray-700">
+       (024)-6925408
+      </p>
+     </div>
+     <div class="bg-white rounded-xl shadow-lg p-4 fade-in">
+      <iframe allowfullscreen="" height="350" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.1234567890123!2d110.42000000000002!3d-7.000000000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708b1234567890%3A0xabcdef1234567890!2sUniversitas%20Ngudi%20Waluyo!5e0!3m2!1sid!2sid!4v1680000000000!5m2!1sid!2sid" style="border:0;" title="Peta lokasi Universitas Ngudi Waluyo" width="100%">
+      </iframe>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Form Pendaftaran / Inquiry -->
+  <section class="max-w-4xl mx-auto px-6 py-20" id="pendaftaran">
+   <h2 class="text-3xl font-bold text-blue-800 mb-12 text-center fade-in">
+    Formulir Pendaftaran &amp; Pertanyaan
+   </h2>
+   <form action="#" class="bg-white rounded-xl shadow-lg p-10 fade-in" method="POST" novalidate="">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+     <div>
+      <label class="block text-blue-700 font-semibold mb-2" for="nama">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-blue-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-blue-700 font-semibold mb-2" for="email">
+       Email
+      </label>
+      <input class="w-full border border-blue-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="email" name="email" placeholder="Masukkan email Anda" required="" type="email"/>
+     </div>
+    </div>
+    <div class="mb-6">
+     <label class="block text-blue-700 font-semibold mb-2" for="telepon">
+      Nomor Telepon
+     </label>
+     <input class="w-full border border-blue-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="telepon" name="telepon" placeholder="Masukkan nomor telepon Anda" type="tel"/>
+    </div>
+    <div class="mb-6">
+     <label class="block text-blue-700 font-semibold mb-2" for="pesan">
+      Pesan / Pertanyaan
+     </label>
+     <textarea class="w-full border border-blue-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition resize-none" id="pesan" name="pesan" placeholder="Tulis pesan atau pertanyaan Anda di sini" rows="5"></textarea>
+    </div>
+    <button class="bg-yellow-400 text-blue-900 font-bold px-8 py-3 rounded-lg shadow-lg hover:bg-yellow-300 transition-colors w-full md:w-auto" type="submit">
+     Kirim
+    </button>
+   </form>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-blue-800 text-blue-100 py-12">
+   <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+    <div>
+     <h4 class="font-bold text-lg mb-4">
+      Universitas Ngudi Waluyo
+     </h4>
+     <p>
+      Fakultas Komputer dan Pendidikan
+      <br/>
+      Program Studi S1 Teknik Informatika
+      <br/>
+      <br/>
+      Jl. Diponegoro No. 186, Gedanganak, Ungaran Timur, Kabupaten Semarang, Jawa Tengah, Indonesia.
+     </p>
+    </div>
+    <div>
+     <h4 class="font-bold text-lg mb-4">
+      Sosial Media
+     </h4>
+     <ul class="flex space-x-6 text-yellow-400">
+      <li>
+       <a aria-label="Facebook" href="https://www.facebook.com/tiunwungaran" rel="noopener" target="_blank">
+        <i class="fab fa-facebook fa-2x hover:text-yellow-300 transition-colors">
+        </i>
+       </a>
+      </li>
+      <li>
+       <a aria-label="Instagram" href="https://www.instagram.com/tiunwungaran?igsh=MW40eG5rZGRwdnNreg==" rel="noopener" target="_blank">
+        <i class="fab fa-instagram fa-2x hover:text-yellow-300 transition-colors">
+        </i>
+       </a>
+      </li>
+      <li>
+       <a aria-label="Youtube" href="https://www.youtube.com/@teknikinformatikaunw525" rel="noopener" target="_blank">
+        <i class="fab fa-Youtube fa-2x hover:text-yellow-300 transition-colors">
+        </i>
+       </a>
+      </li>
+     </ul>
+    </div>
+    <div>
+     <h4 class="font-bold text-lg mb-4">
+      Kontak
+     </h4>
+     <p>
+      <i class="fas fa-envelope mr-2">
+      </i>
+      informatika@unw.ac.id
+     </p>
+     <p>
+      <i class="fas fa-phone-alt mr-2">
+      </i>
+      Tel: (024)-6925408
+     </p>
+     <p>
+      <i class="fas fa-phone-alt mr-2">
+      </i>
+      Fax: (024)-6925408
+     </p>
+     <p>
+      <i class="fas fa-map-marker-alt mr-2">
+      </i>
+      Jl. Diponegoro No. 186, Gedanganak, Ungaran Timur, Kabupaten Semarang, Jawa Tengah, Indonesia.
+     </p>
+    </div>
+    <br/>
+   </div>
+   <div class="text-center mt-8 text-blue-200 text-sm">
+    © 2025 Program Studi S1 Teknik Informatika, Fakultas Komputer dan Pendidikan, Universitas Ngudi Waluyo. Semua hak cipta dilindungi.
+   </div>
+  </footer>
+  <script>
+   // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Fade-in animation on scroll
+    const faders = document.querySelectorAll('.fade-in');
+
+    const appearOptions = {
+      threshold: 0.1,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) {
+          return;
+        } else {
+          entry.target.classList.add('visible');
+          appearOnScroll.unobserve(entry.target);
+        }
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+      appearOnScroll.observe(fader);
+    });
+
+    // Image slider for Beranda section
+    const images = [
+      {
+        src: "https://placehold.co/600x400/png?text=Gambar+1+Teknik+Informatika+Universitas+Ngudi+Waluyo",
+        alt: "Gambar ilustrasi mahasiswa dan teknologi digital di kampus Universitas Ngudi Waluyo dengan latar belakang biru dan kuning"
+      },
+      {
+        src: "https://placehold.co/600x400/png?text=Gambar+2+Laboratorium+Komputer+Modern",
+        alt: "Gambar laboratorium komputer modern dengan deretan komputer dan kursi ergonomis berwarna biru dan kuning"
+      },
+      {
+        src: "https://placehold.co/600x400/png?text=Gambar+3+Workshop+Pengembangan+Web",
+        alt: "Gambar workshop pengembangan web dengan peserta aktif dan instruktur di ruang kelas berwarna biru dan kuning"
+      },
+      {
+        src: "https://placehold.co/600x400/png?text=Gambar+4+Mahasiswa+Belajar+di+Kampus",
+        alt: "Gambar mahasiswa sedang belajar menggunakan laptop di area kampus dengan latar belakang biru dan kuning"
+      }
+    ];
+
+    let currentIndex = 0;
+    const sliderImage = document.getElementById('slider-image');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+
+    function updateImage(index) {
+      sliderImage.src = images[index].src;
+      sliderImage.alt = images[index].alt;
+    }
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + images.length) % images.length;
+      updateImage(currentIndex);
+    });
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % images.length;
+      updateImage(currentIndex);
+    });
+  </script>
+ </body>
+</html>
